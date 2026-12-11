@@ -4,6 +4,7 @@ Web giới thiệu dịch vụ AI cho doanh nghiệp của A1demy: đào tạo, 
 
 - Trang chính: https://ongchuecom.github.io/a1demy-ai/
 - Private AI Hub: https://ongchuecom.github.io/a1demy-ai/private-ai-hub/
+- Trợ lý Hedgy: https://ongchuecom.github.io/a1demy-ai/hedgy/ (bản tĩnh của https://hedgy.fractal.vn/)
 
 ## Cấu trúc
 
@@ -13,6 +14,8 @@ hero.mp4                      Video nền slide đầu: trung tâm điều hành
 private-ai-hub/index.html     Trang Private AI Hub (HTML + CSS + JS trong một file)
 private-ai-hub/ai-engine.mp4  Video demo "Cỗ máy AI Engine" 3 phút, có tiếng (~4.7 MB)
 private-ai-hub/ai-engine-poster.jpg  Ảnh bìa video demo, cũng dùng làm nền slide Private AI Hub ở trang chính
+hedgy/index.html              Trang Trợ lý Hedgy (HTML + CSS + JS trong một file), menu "Trợ lý Hedgy" ở trang chính
+hedgy/assets/                 Logo, mascot, ảnh, 7 video demo của Hedgy (~46 MB)
 .nojekyll                     Tắt Jekyll của GitHub Pages
 ```
 
@@ -28,6 +31,12 @@ git push origin main:gh-pages   # cập nhật web, khoảng 1 phút sau là th�
 ```
 
 Nếu muốn gọn hơn: vào Settings › Pages, đổi Source sang nhánh `main`, sau đó chỉ cần push `main`.
+
+## Trang Hedgy
+
+Nội dung chép từ site Hedgy trên hệ thống Hedgehog (https://hedgy.fractal.vn/, chỉnh ở app.fractal.vn › CMS). Sửa nội dung bên đó thì phải sửa tay ở đây; dữ liệu hội thoại và 7 tab video nằm trong mảng `SCENARIOS` và `CASES` cuối file.
+
+Tạm bỏ khung chat "Hỏi thử" với chatbot Hedgy (bản gốc có). Muốn gắn lại: nhúng widget `https://app.fractal.vn/widgets/chat-widget.iife.js` với `data-mode="panel"`, và thêm `https://ongchuecom.github.io` vào bot Hedgy › tab Nhúng › Allowed origins, không thì bot từ chối (403 `origin_not_allowed`). `assets/hedgy-wave.svg` để sẵn cho khung này.
 
 ## Hệ màu
 
