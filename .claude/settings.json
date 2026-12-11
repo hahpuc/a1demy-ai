@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 scripts/check.py)",
+      "Bash(python3 -m http.server 8765 --bind 127.0.0.1)",
+      "Bash(npx prettier@3 --write \"assets/**/*.{css,js}\")",
+      "Bash(npx prettier@3 --check \"assets/**/*.{css,js}\")",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)"
+    ],
+    "ask": [
+      "Bash(git push:*)"
+    ]
+  }
+}

@@ -1,0 +1,190 @@
+/* A1demy: phần dùng chung của trang chính và Private AI Hub. Trang Hedgy có CSS riêng (thương hiệu khác). */
+
+/* Màu và đổ bóng */
+:root {
+  /* Tên biến giữ từ bản cũ: --green / --orange nay là hai sắc cam đất. */
+  --bg: #faf9f5;
+  --soft: #edf6f7;
+  --soft2: #f5ece4;
+  --ink: #141413;
+  --muted: #5e5d59;
+  --line: #e5e1d8;
+  --green: #d97757;
+  --green-d: #b9552f;
+  --orange: #c96442;
+  --orange-d: #a9472a;
+  /* Màu phụ Aqua Splash (Pantone 2027, 14-4812) cho trạng thái tốt, dự báo, đường nối */
+  --aqua: #88ced8;
+  --aqua-soft: #e3f3f5;
+  --aqua-pale: #d7eff2;
+  --aqua-line: #2a8c99;
+  --aqua-d: #16606a;
+  --aqua-dd: #0f4f57;
+  --teal: #6a9bcc;
+  --dark: #262624;
+  --grad: #d97757;
+  --shadow: 0 1px 2px rgba(14, 27, 20, 0.05), 0 12px 32px -12px rgba(14, 27, 20, 0.16);
+  --shadow-g: 0 16px 40px -16px rgba(217, 119, 87, 0.55);
+  --shadow-o: 0 16px 40px -16px rgba(201, 100, 66, 0.6);
+  color-scheme: light;
+}
+
+/* Nền tảng */
+:root {
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+html {
+  scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 84px);
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family:
+    'Be Vietnam Pro',
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+  font-size: 17px;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0 0 auto;
+  height: env(safe-area-inset-top, 0px);
+  z-index: 60;
+  background: var(--bg);
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
+.wrap {
+  width: min(1220px, 100% - 40px);
+  margin-inline: auto;
+  position: relative;
+}
+
+p {
+  margin: 0;
+}
+
+/* Chữ */
+h1,
+h2 {
+  font-family: Unbounded, 'Be Vietnam Pro', sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+  margin: 0;
+}
+
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--green-d);
+}
+
+/* Nút */
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-green {
+  background: var(--green);
+  color: #fff;
+  box-shadow: var(--shadow-g);
+}
+
+.btn-orange {
+  background: var(--orange);
+  color: #fff;
+  box-shadow: var(--shadow-o);
+}
+
+.btn-line {
+  background: #fff;
+  color: var(--ink);
+  box-shadow: inset 0 0 0 1.5px var(--line);
+}
+
+.btn-line:hover {
+  box-shadow: inset 0 0 0 1.5px var(--green);
+}
+
+.ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+/* Header */
+header {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 50;
+  padding: 14px 0;
+}
+
+.brand i::after {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.nav ul a:hover {
+  color: var(--orange-d);
+}
+
+.nav .btn {
+  padding: 11px 20px;
+  font-size: 15px;
+}
+
+/* Nền section, footer */
+.soft {
+  background: var(--soft);
+}
+
+.soft2 {
+  background: var(--soft2);
+}
+
+footer {
+  padding: 30px 0 44px;
+  color: var(--muted);
+  font-size: 14px;
+  text-align: center;
+}
