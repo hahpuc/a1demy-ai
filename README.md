@@ -4,7 +4,7 @@ Web giới thiệu dịch vụ AI cho doanh nghiệp của A1demy: đào tạo, 
 
 - Trang chính: https://ongchuecom.github.io/a1demy-ai/
 - Private AI Hub: https://ongchuecom.github.io/a1demy-ai/private-ai-hub/
-- Trợ lý Hedgy: https://ongchuecom.github.io/a1demy-ai/hedgy/ (bản tĩnh của https://hedgy.fractal.vn/)
+- Trợ lý Hedgy: https://ongchuecom.github.io/a1demy-ai/hedgy/
 
 ## Cấu trúc
 
